@@ -26,16 +26,12 @@ type Trainee = {
 };
 
 const TRAINEES: Trainee[] = [
-  { id: 1, name: "Hafsah Akinola", track: "Retail Banking", done: 5, att: 96, last: "Submitted Credit basics quiz", when: "Today" },
-  { id: 2, name: "Zion Sokoya", track: "Digital Banking", done: 6, att: 100, last: "Led the digital channels workshop", when: "Today" },
+  { id: 1, name: "Olatunji Victor", track: "Retail Banking", done: 5, att: 96, last: "Submitted Credit basics quiz", when: "Today" },
+  { id: 2, name: "Ekezie Chukwuemeka", track: "Digital Banking", done: 6, att: 100, last: "Led the digital channels workshop", when: "Today" },
   { id: 3, name: "Adebisi Muhammad Adeniyi", track: "UI/UX", done: 4, att: 88, last: "Completed KYC and compliance module", when: "Yesterday" },
-  { id: 4, name: "Oluwadamisola Adedeji", track: "Credit and Risk", done: 3, att: 72, last: "Attended customer service role-play", when: "2 days ago" },
+  { id: 4, name: "Igbojianya Oscar", track: "Credit and Risk", done: 3, att: 72, last: "Attended customer service role-play", when: "2 days ago" },
   { id: 5, name: "Ismail Abdulsalam", track: "Retail Banking", done: 5, att: 94, last: "Scored 92% on account operations test", when: "Yesterday" },
-  { id: 6, name: "Abdulsalam Muhammad Abba", track: "Credit and Risk", done: 4, att: 90, last: "Submitted loan case study", when: "Today" },
-  { id: 7, name: "ojochonu Egene", track: "Digital Banking", done: 6, att: 98, last: "Finished fraud awareness course", when: "Today" },
-  { id: 8, name: "Olatunji Victor", track: "Compliance", done: 2, att: 65, last: "Missed Tuesday session, makeup booked", when: "3 days ago" },
-  { id: 9, name: "Aghanukwu Janice chiwendu", track: "Retail Banking", done: 4, att: 92, last: "Posted capstone proposal draft", when: "Yesterday" },
-  { id: 10, name: "Soronnadi Chiamaka", track: "Digital Banking", done: 5, att: 85, last: "Joined mobile banking lab", when: "2 days ago" },
+  { id: 6, name: "Popoola Bisola", track: "Credit and Risk", done: 4, att: 90, last: "Submitted loan case study", when: "Today" }, 
 ];
 // -----------------------------------------
 
