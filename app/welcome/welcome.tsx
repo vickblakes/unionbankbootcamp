@@ -26,12 +26,12 @@ type Trainee = {
 };
 
 const TRAINEES: Trainee[] = [
-  { id: 1, name: "Olatunji Victor", track: "Retail Banking", done: 5, att: 96, last: "Submitted Credit basics quiz", when: "Today" },
+  { id: 1, name: "Olatunji Victor", track: "Retail Banking", done: 5, att: 100, last: "Submitted Credit basics quiz", when: "Today" },
   { id: 2, name: "Ekezie Chukwuemeka", track: "Digital Banking", done: 6, att: 100, last: "Led the digital channels workshop", when: "Today" },
-  { id: 3, name: "Adebisi Muhammad Adeniyi", track: "UI/UX", done: 4, att: 88, last: "Completed KYC and compliance module", when: "Yesterday" },
-  { id: 4, name: "Igbojianya Oscar", track: "Credit and Risk", done: 3, att: 72, last: "Attended customer service role-play", when: "2 days ago" },
-  { id: 5, name: "Ismail Abdulsalam", track: "Retail Banking", done: 5, att: 94, last: "Scored 92% on account operations test", when: "Yesterday" },
-  { id: 6, name: "Popoola Bisola", track: "Credit and Risk", done: 4, att: 90, last: "Submitted loan case study", when: "Today" }, 
+  { id: 3, name: "Adebisi Muhammed Adeniyi", track: "Data Analyst", done: 4, att: 98, last: "Completed KYC and compliance module", when: "Yesterday" },
+  { id: 4, name: "Igbojianya Oscar", track: "Credit and Risk", done: 3, att: 100, last: "Attended customer service role-play", when: "2 days ago" },
+  { id: 5, name: "Ismail Abdulsalam", track: "Retail Banking", done: 5, att: 100, last: "Scored 92% on account operations test", when: "Yesterday" },
+  { id: 6, name: "Popoola Bisola", track: "Credit and Risk", done: 4, att: 100, last: "Submitted loan case study", when: "Today" }, 
 ];
 // -----------------------------------------
 
